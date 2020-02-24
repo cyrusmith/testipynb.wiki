@@ -1,4 +1,4 @@
-<script>alert('Hello!')</script>
+"Let $\text{S}1(N) = \sum{p=1}^N \text{E}(p)$"
 Welcome to the testipynb wiki!
 
 In equation $\eqref{eq:sample}$, we find the value of an
